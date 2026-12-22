@@ -2,8 +2,8 @@
 
 Hello, my name is Leonardo Miguel!
 ====================================================================================================================================
-Software Developer in São Paulo, Brazil 🌎<br/>
-Open to Junior and Entry-Level Job Opportunities 💼
+FDE Agentic AI Developer in São Paulo, Brazil 🌎<br/>
+Open to Mid and Junior-Level Job Opportunities 💼
 
 ## Socials
 [![Linkedin](https://img.shields.io/badge/-LinkedIn/leomsantos-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/leomsantos/)](https://www.linkedin.com/in/leomsantos/)
@@ -12,9 +12,7 @@ Open to Junior and Entry-Level Job Opportunities 💼
 
 
 ## About Me
-- ⭐ Passionate about exploring new technologies and developing software for the future!
-- 🎓 Studying Computer Science at the Universidade São Judas Tadeu (USJT).
-- 🚀 Focus on Python, MySQL, ML and AI.
+- 🚀 Focus on Azure Foundry, Agent MCP, Copilot Studio, Python, MySQL
 - 📖 Learning more about LLMs, Computer Vision, and NLP.
 
 ## Skills
